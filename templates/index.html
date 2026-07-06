@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion de Libros</title>
+</head>
+<body bgcolor="#f4f4f9">
+
+    <font face="Arial, Helvetica, sans-serif">
+    <center>
+        
+        <br>
+        <table border="0" bgcolor="#ffffff" width="450" cellpadding="20" style="border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <tr>
+                <td align="center">
+                    <h2>Registrar Nuevo Libro</h2>
+                    
+                    <form action="/registrar" method="POST">
+                        <p>
+                            <label for="titulo"><b>Titulo del Libro:</b></label><br>
+                            <input type="text" id="titulo" name="titulo" size="40" required>
+                        </p>
+                        <p>
+                            <label for="autor"><b>Autor del Libro:</b></label><br>
+                            <input type="text" id="autor" name="autor" size="40" required>
+                        </p>
+                        <p>
+                            <input type="submit" value="Guardar Libro" style="padding: 8px 20px; cursor: pointer;">
+                        </p>
+                    </form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <h2>Listado Completo de Libros</h2>
+        
+        <table border="1" cellpadding="10" cellspacing="0" width="600" bgcolor="#ffffff">
+            <thead>
+                <tr bgcolor="#007bff">
+                    <th><font color="white">ID</font></th>
+                    <th><font color="white">Titulo</font></th>
+                    <th><font color="white">Autor</font></th>
+                </tr>
+            </thead>
+            <tbody>
+                {{ tabla_libros | safe }}
+            </tbody>
+        </table>
+
+    </center>
+    </font>
+
+</body>
+</html>
